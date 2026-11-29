@@ -11,7 +11,7 @@ reviewed_at: "2026-11-29"
 order: 2022
 related: ["interface.search-suggestions", "interface.stable-search-input", "interface.faceted-catalog", "interface.calendar-availability"]
 sources: ["https://www.w3.org/WAI/ARIA/apg/patterns/combobox/", "https://www.w3.org/WAI/WCAG22/Understanding/reflow.html"]
-illustrations: {"bad": {"path": "registry/standards/ui/admin-interface/assets/catalog-search-bad.webp", "alt": "Учебный антипример: поле меняет положение, старый ответ заменяет ввод, идеи обрезаны прокруткой."}, "good": {"path": "registry/standards/ui/admin-interface/assets/catalog-search-good.webp", "alt": "Учебный пример трёх состояний: подсказки при фокусе, стабильный ввод с обновлением результатов, идеи в области пустой выдачи."}}
+illustrations: {"bad": {"path": "registry/standards/ui/admin-interface/assets/catalog-search-bad.webp", "alt": "Обезличенный учебный антипример на трёх условных смартфонах: поле меняет положение, ввод теряется, идеи обрезаны прокруткой."}, "good": {"path": "registry/standards/ui/admin-interface/assets/catalog-search-good.webp", "alt": "Обезличенный учебный пример на трёх условных смартфонах: подсказки при фокусе, стабильный ввод с обновлением результатов, идеи в области пустой выдачи."}}
 ---
 
 # Полезные альтернативы при пустой выдаче
