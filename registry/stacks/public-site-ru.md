@@ -37,3 +37,9 @@
 Юридическая применимость определяется конкретным оператором. Баннер cookies и число checkbox не заменяют эту работу. SEO-профиль не гарантирует индексирование или позиции. Предложения поиска и fuzzy matching включаются только после определения данных, прав и качества выдачи.
 
 Для интернет-магазина дополнительно нужны платежный, заказный и потребительский контракты. Этот профиль не заявляет полное покрытие законодательства о продаже товаров, кассах, маркировке, лицензировании или отраслевых обязанностях.
+
+## Каталог с поиском и фильтрами
+
+Если есть такой каталог, включите [faceted-catalog](../standards/ui/admin-interface/rules/faceted-catalog.md), [stable-search-input](../standards/ui/admin-interface/rules/stable-search-input.md), [responsive-catalog-controls](../standards/ui/admin-interface/rules/responsive-catalog-controls.md) и [catalog-empty-recovery](../standards/ui/admin-interface/rules/catalog-empty-recovery.md). Для расписания примените [filtered-schedule](../standards/ui/admin-interface/rules/filtered-schedule.md) и [calendar-availability](../standards/ui/admin-interface/rules/calendar-availability.md). Для естественного ввода, аналитики и промо выберите соответствующие правила по наличию функций; не добавляйте сбор данных ради профиля.
+
+[Матрица приёмки](../../templates/catalog-interface-acceptance.md) проверяет состояния, переходы, запросы, доступность и опубликованную ревизию. [История решений](../../docs/catalog-interface-lessons.md) объясняет, какие ранние варианты отменены. При отсутствии каталога эти требования — not-applicable с причиной.

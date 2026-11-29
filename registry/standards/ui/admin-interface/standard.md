@@ -14,7 +14,7 @@
 | Роли сопровождения из прежнего манифеста | `maintainers` |
 | Языки | не ограничено языком |
 | Среды / технологии | any |
-| Число правил | 47 |
+| Число правил | 54 |
 
 Версия и статус перенесены из прежнего `standard.yaml` как сведения об исходном модуле. Они не означают новое ревью, назначение конкретного ответственного, полноту требований или проверенную готовность приложения. Даты содержательной проверки указаны в самих правилах.
 
@@ -69,6 +69,16 @@
 | `interface.product-variants` | [Варианты, остатки, цены и адреса товара](rules/product-variants.md) | Обязательно |
 | `interface.order-financial-history` | [Снимок заказа и история денег](rules/order-financial-history.md) | Обязательно |
 | `interface.filtered-schedule` | [Календарь и выдача по подходящим датам](rules/filtered-schedule.md) | Обязательно |
+
+| `interface.stable-search-input` | [Стабильный ввод при живом поиске](rules/stable-search-input.md) | Обязательно |
+| `interface.faceted-catalog` | [Согласованная логика фасетных фильтров](rules/faceted-catalog.md) | Обязательно |
+| `interface.catalog-empty-recovery` | [Полезные альтернативы при пустой выдаче](rules/catalog-empty-recovery.md) | Обязательно |
+| `interface.responsive-catalog-controls` | [Управление каталогом на узком экране](rules/responsive-catalog-controls.md) | Обязательно |
+| `interface.calendar-availability` | [Агрегированная доступность календаря](rules/calendar-availability.md) | Обязательно |
+| `interface.contextual-catalog-media` | [Релевантные изображения и промоблоки каталога](rules/contextual-catalog-media.md) | Рекомендуется |
+| `interface.search-observation` | [Наблюдение за завершёнными поисковыми запросами](rules/search-observation.md) | Рекомендуется |
+
+[История решений каталога](../../../../docs/catalog-interface-lessons.md) · [Матрица приёмки](../../../../templates/catalog-interface-acceptance.md).
 
 ## Зависимости и область применения
 

@@ -1,6 +1,6 @@
 # Каталог инженерных требований
 
-Редакция от 19 ноября 2026 года: **240 правил, 20 разделов, 27 модулей**. Канонический текст находится только в связанных `rules/*.md`. Уровень обязательности действует в пределах области применения статьи.
+Редакция от 29 ноября 2026 года: **247 правил, 20 разделов, 27 модулей**. Канонический текст находится только в связанных `rules/*.md`. Уровень обязательности действует в пределах области применения статьи.
 
 [Результат содержательной редакции](revision-2026-11-13.md) · [Языковые требования](language-baselines.md) · [Профили](stack-profiles.md) · [Статус публикации](publication-status.md).
 
@@ -15,7 +15,7 @@
 | [API](../registry/handbook/api.md) | 9 |
 | [Backend](../registry/handbook/backend.md) | 7 |
 | [Frontend](../registry/handbook/frontend.md) | 10 |
-| [Интерфейс](../registry/handbook/interface.md) | 47 |
+| [Интерфейс](../registry/handbook/interface.md) | 54 |
 | [Фреймворки и CMS](../registry/handbook/frameworks.md) | 25 |
 | [Интеграции](../registry/handbook/integrations.md) | 7 |
 | [Кеш и фоновые задачи](../registry/handbook/caching.md) | 8 |
@@ -172,6 +172,13 @@
 | `interface.product-variants` | [Варианты, остатки, цены и адреса товара](../registry/standards/ui/admin-interface/rules/product-variants.md) | Обязательно | `ui/admin-interface` |
 | `interface.order-financial-history` | [Снимок заказа и история денег](../registry/standards/ui/admin-interface/rules/order-financial-history.md) | Обязательно | `ui/admin-interface` |
 | `interface.filtered-schedule` | [Календарь и выдача по подходящим датам](../registry/standards/ui/admin-interface/rules/filtered-schedule.md) | Обязательно | `ui/admin-interface` |
+| `interface.stable-search-input` | [Стабильный ввод при живом поиске](../registry/standards/ui/admin-interface/rules/stable-search-input.md) | Обязательно | `ui/admin-interface` |
+| `interface.faceted-catalog` | [Согласованная логика фасетных фильтров](../registry/standards/ui/admin-interface/rules/faceted-catalog.md) | Обязательно | `ui/admin-interface` |
+| `interface.catalog-empty-recovery` | [Полезные альтернативы при пустой выдаче](../registry/standards/ui/admin-interface/rules/catalog-empty-recovery.md) | Обязательно | `ui/admin-interface` |
+| `interface.responsive-catalog-controls` | [Управление каталогом на узком экране](../registry/standards/ui/admin-interface/rules/responsive-catalog-controls.md) | Обязательно | `ui/admin-interface` |
+| `interface.calendar-availability` | [Агрегированная доступность календаря](../registry/standards/ui/admin-interface/rules/calendar-availability.md) | Обязательно | `ui/admin-interface` |
+| `interface.contextual-catalog-media` | [Релевантные изображения и промоблоки каталога](../registry/standards/ui/admin-interface/rules/contextual-catalog-media.md) | Рекомендуется | `ui/admin-interface` |
+| `interface.search-observation` | [Наблюдение за завершёнными поисковыми запросами](../registry/standards/ui/admin-interface/rules/search-observation.md) | Рекомендуется | `ui/admin-interface` |
 
 ## Фреймворки и CMS
 

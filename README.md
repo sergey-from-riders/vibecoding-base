@@ -2,7 +2,7 @@
 
 Открытая база инженерных требований для разработки с ИИ: область применения, нормы, примеры, первоисточники и критерии приемки.
 
-**240 правил, 20 разделов, 27 тематических модулей.** Основной язык — русский. [English overview](README.en.md). Редакция опубликована в справочнике [eval.su/standards](https://eval.su/standards/); точная текущая версия и результаты проверки доступны в [статусе публикации](docs/publication-status.md).
+**247 правил, 20 разделов, 27 тематических модулей.** Основной язык — русский. [English overview](README.en.md). Справочник доступен на [eval.su/standards](https://eval.su/standards/); точная текущая версия и результаты проверки доступны в [статусе публикации](docs/publication-status.md).
 
 [Перенос сайтов и админок](https://eval.su/standards/migration/) · [Инструкция](https://eval.su/standards/migration/playbook/) · [Шаблон переноса](templates/site-migration.md).
 
@@ -56,3 +56,5 @@
 - [Как внести изменение](CONTRIBUTING.md), [версии](docs/standards-versioning.md), [даты публикации](docs/publication-dates.md).
 - [Закрытие аудита и дальнейшие проверки](docs/standards-backlog.md), [промпт уточнения правила](prompts/refine-standard.md).
 - [Миграция и откат](docs/migration-to-docs-only.md), [безопасность](SECURITY.md), [лицензия MIT](LICENSE).
+
+[Разбор интерфейса каталога: 159 реплик и решений](docs/catalog-interface-lessons.md) · [Матрица приёмки и 50 запросов](templates/catalog-interface-acceptance.md).
