@@ -7,9 +7,9 @@ level: "required"
 tags: ["расписание","даты","туры","фильтры","сортировка","без JavaScript"]
 technologies: ["Web"]
 published_at: "2026-11-19"
-reviewed_at: "2026-11-19"
+reviewed_at: "2026-11-29"
 order: 2017
-related: ["interface.incremental-loading","interface.table-sorting","api.pagination","database.time-money","migration.feature-parity"]
+related: ["interface.incremental-loading", "interface.table-sorting", "api.pagination", "database.time-money", "migration.feature-parity", "interface.calendar-availability", "interface.row-navigation"]
 sources: ["https://www.postgresql.org/docs/current/rangetypes.html","https://playwright.dev/docs/test-assertions"]
 ---
 
@@ -56,6 +56,12 @@ sources: ["https://www.postgresql.org/docs/current/rangetypes.html","https://pla
 ## Пример применения
 
 У двух походов есть мартовские и июньские выезды. После фильтра на июнь первым становится поход с ближайшим июньским отправлением. Следующий месяц открывается прямой ссылкой. На телефоне видны целиком цена и длительность.
+
+### Доступность и дополнительные даты
+
+Маркер дня, количество в подсказке, сезонная подборка, сортировка и дата карточки должны опираться на одну модель доступности. Для загрузки периодов используйте `interface.calendar-availability`: агрегат, кеш и независимые зависимости месячной сетки и общих подборок.
+
+Карточка сначала показывает ближайшую дату из подходящих отправлений. Кнопка «ещё N дат» открывает оставшиеся даты явно указанной области — подходящие или полное расписание. Hover-подсказка имеет доступный эквивалент при фокусе и на сенсорном экране; нажатие не открывает саму карточку. Проверяйте край окна, наложение закреплённой панели и отсутствие пустых рекомендаций.
 
 ## Как проверить
 
