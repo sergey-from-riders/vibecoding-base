@@ -7,7 +7,7 @@ level: "required"
 tags: ["шапка", "верхнее меню", "sticky", "fixed", "навигация", "прокрутка"]
 technologies: ["Web", "HTML", "CSS"]
 published_at: "2026-11-19"
-reviewed_at: "2026-11-19"
+reviewed_at: "2026-11-29"
 order: 1307
 related: ["interface.mobile-actions", "interface.navigation-links", "interface.sticky-header", "interface.keyboard-mobile"]
 sources: ["https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/position", "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/scroll-padding-top", "https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html", "https://www.w3.org/WAI/WCAG22/Understanding/reflow.html", "https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/examples/disclosure-navigation-hybrid/"]
@@ -45,7 +45,7 @@ sources: ["https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties
 
 ## Когда применять
 
-Для страниц сайта с верхней основной навигацией. Это принятое требование справочника к таким страницам, а не обязанность любого сайта по WCAG. Специализированный полноэкранный просмотр, модальный сценарий и страница без общей шапки имеют отдельную область применения.
+Для страниц сайта с верхней основной навигацией. Это принятое требование справочника к таким страницам, а не обязанность любого сайта по WCAG. Специализированный полноэкранный просмотр, модальный сценарий и страница без общей шапки имеют отдельную область применения. В [непрерывном визуальном подборе](../../discovery-interface/rules/continuous-detail.md) отсутствие общей шапки не считается дефектом: положение управления определяется его контрактом и проверкой обратного пути, без обязательной плавающей панели.
 
 Во время открытого модального окна верхнее меню страницы не остается активным поверх него: управление принадлежит диалогу. На низком экране или при большом масштабе уменьшайте состав и высоту шапки, сохраняя доступ к основным действиям. Если закрепление даже в компактном виде делает задачу недоступной, зафиксируйте исключение для этого состояния и доступный способ навигации.
 

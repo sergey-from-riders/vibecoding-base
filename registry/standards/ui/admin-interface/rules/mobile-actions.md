@@ -7,7 +7,7 @@ level: "required"
 tags: ["мобильная версия", "верхняя панель", "кнопки", "приоритеты", "safe area", "навигация"]
 technologies: ["Web", "HTML", "CSS"]
 published_at: "2026-11-19"
-reviewed_at: "2026-11-19"
+reviewed_at: "2026-11-29"
 order: 1309
 related: ["interface.sticky-navigation", "interface.svg-logo", "interface.telephone-links", "interface.cart-confirmation", "interface.keyboard-mobile"]
 sources: ["https://www.w3.org/WAI/WCAG22/Understanding/reflow.html", "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html", "https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html", "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/env", "https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/examples/disclosure-navigation-hybrid/"]
@@ -47,7 +47,7 @@ sources: ["https://www.w3.org/WAI/WCAG22/Understanding/reflow.html", "https://ww
 
 Для мобильной версии сайта с основной навигацией и повторяющимися действиями. Какие действия важны, определяется задачей: для магазина это могут быть каталог, поиск и корзина; для услуги — запись и связь; для личного кабинета — текущая работа и сообщения. Все перечисленное не требуется одновременно каждому сайту.
 
-Постоянно видимый набор — продуктовое правило справочника. В модальном или полноэкранном сценарии действует управление этого сценария; фоновые кнопки сайта не должны мешать. Исключения для экранной клавиатуры и очень низкого окна согласуются с правилом закрепленной навигации.
+Постоянно видимый набор — продуктовое правило справочника. В модальном или полноэкранном сценарии действует управление этого сценария; фоновые кнопки сайта не должны мешать. Для [визуального подбора](../../discovery-interface/standard.md) состав, положение и доступность действий определены отдельным контрактом. Это правило не требует возвращать постоянную панель «Пропустить / Сохранить» поверх подробностей или формы. Исключения для экранной клавиатуры и очень низкого окна согласуются с правилом закрепленной навигации.
 
 ### Требования
 

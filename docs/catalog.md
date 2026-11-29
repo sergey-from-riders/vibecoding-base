@@ -1,6 +1,6 @@
 # Каталог инженерных требований
 
-Редакция от 19 ноября 2026 года: **240 правил, 20 разделов, 27 модулей**. Канонический текст находится только в связанных `rules/*.md`. Уровень обязательности действует в пределах области применения статьи.
+Кандидат редакции от 29 ноября 2026 года: **249 правил, 20 разделов, 28 модулей**. Канонический текст находится только в связанных `rules/*.md`. Уровень обязательности действует в пределах области применения статьи.
 
 [Результат содержательной редакции](revision-2026-11-13.md) · [Языковые требования](language-baselines.md) · [Профили](stack-profiles.md) · [Статус публикации](publication-status.md).
 
@@ -15,7 +15,7 @@
 | [API](../registry/handbook/api.md) | 9 |
 | [Backend](../registry/handbook/backend.md) | 7 |
 | [Frontend](../registry/handbook/frontend.md) | 10 |
-| [Интерфейс](../registry/handbook/interface.md) | 47 |
+| [Интерфейс](../registry/handbook/interface.md) | 56 |
 | [Фреймворки и CMS](../registry/handbook/frameworks.md) | 25 |
 | [Интеграции](../registry/handbook/integrations.md) | 7 |
 | [Кеш и фоновые задачи](../registry/handbook/caching.md) | 8 |
@@ -172,6 +172,15 @@
 | `interface.product-variants` | [Варианты, остатки, цены и адреса товара](../registry/standards/ui/admin-interface/rules/product-variants.md) | Обязательно | `ui/admin-interface` |
 | `interface.order-financial-history` | [Снимок заказа и история денег](../registry/standards/ui/admin-interface/rules/order-financial-history.md) | Обязательно | `ui/admin-interface` |
 | `interface.filtered-schedule` | [Календарь и выдача по подходящим датам](../registry/standards/ui/admin-interface/rules/filtered-schedule.md) | Обязательно | `ui/admin-interface` |
+| `interface.content-first` | [Первый экран: содержание и решение](../registry/standards/ui/discovery-interface/rules/content-first.md) | По условию | `ui/discovery-interface` |
+| `interface.continuous-detail` | [Подробности как продолжение страницы](../registry/standards/ui/discovery-interface/rules/continuous-detail.md) | По условию | `ui/discovery-interface` |
+| `interface.cross-input-gestures` | [Жесты на сенсоре, мыши и клавиатуре](../registry/standards/ui/discovery-interface/rules/cross-input-gestures.md) | Обязательно | `ui/discovery-interface` |
+| `interface.host-safe-viewport` | [Полный экран и безопасные области приложения](../registry/standards/ui/discovery-interface/rules/host-safe-viewport.md) | Обязательно | `ui/discovery-interface` |
+| `interface.filter-commit` | [Отдельный фильтр и явное применение](../registry/standards/ui/discovery-interface/rules/filter-commit.md) | Обязательно | `ui/discovery-interface` |
+| `interface.media-preload` | [Качество фото и очередь предзагрузки](../registry/standards/ui/discovery-interface/rules/media-preload.md) | Рекомендуется | `ui/discovery-interface` |
+| `interface.live-recommendations` | [Актуальная выдача без скачков при пересчете](../registry/standards/ui/discovery-interface/rules/live-recommendations.md) | По условию | `ui/discovery-interface` |
+| `interface.discovery-outcomes` | [Формы и завершение подбора без тупика](../registry/standards/ui/discovery-interface/rules/discovery-outcomes.md) | Обязательно | `ui/discovery-interface` |
+| `interface.journey-measurement` | [Метрики пути с определенным смыслом событий](../registry/standards/ui/discovery-interface/rules/journey-measurement.md) | По условию | `ui/discovery-interface` |
 
 ## Фреймворки и CMS
 
