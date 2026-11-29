@@ -1,6 +1,6 @@
 # Каталог инженерных требований
 
-Кандидат редакции от 29 ноября 2026 года: **249 правил, 20 разделов, 28 модулей**. Канонический текст находится только в связанных `rules/*.md`. Уровень обязательности действует в пределах области применения статьи.
+Редакция от 29 ноября 2026 года: **256 правил, 20 разделов, 28 модулей**. Канонический текст находится только в связанных `rules/*.md`. Уровень обязательности действует в пределах области применения статьи.
 
 [Результат содержательной редакции](revision-2026-11-13.md) · [Языковые требования](language-baselines.md) · [Профили](stack-profiles.md) · [Статус публикации](publication-status.md).
 
@@ -15,7 +15,7 @@
 | [API](../registry/handbook/api.md) | 9 |
 | [Backend](../registry/handbook/backend.md) | 7 |
 | [Frontend](../registry/handbook/frontend.md) | 10 |
-| [Интерфейс](../registry/handbook/interface.md) | 56 |
+| [Интерфейс](../registry/handbook/interface.md) | 63 |
 | [Фреймворки и CMS](../registry/handbook/frameworks.md) | 25 |
 | [Интеграции](../registry/handbook/integrations.md) | 7 |
 | [Кеш и фоновые задачи](../registry/handbook/caching.md) | 8 |
@@ -181,6 +181,13 @@
 | `interface.live-recommendations` | [Актуальная выдача без скачков при пересчете](../registry/standards/ui/discovery-interface/rules/live-recommendations.md) | По условию | `ui/discovery-interface` |
 | `interface.discovery-outcomes` | [Формы и завершение подбора без тупика](../registry/standards/ui/discovery-interface/rules/discovery-outcomes.md) | Обязательно | `ui/discovery-interface` |
 | `interface.journey-measurement` | [Метрики пути с определенным смыслом событий](../registry/standards/ui/discovery-interface/rules/journey-measurement.md) | По условию | `ui/discovery-interface` |
+| `interface.stable-search-input` | [Стабильный ввод при живом поиске](../registry/standards/ui/admin-interface/rules/stable-search-input.md) | Обязательно | `ui/admin-interface` |
+| `interface.faceted-catalog` | [Согласованная логика фасетных фильтров](../registry/standards/ui/admin-interface/rules/faceted-catalog.md) | Обязательно | `ui/admin-interface` |
+| `interface.catalog-empty-recovery` | [Полезные альтернативы при пустой выдаче](../registry/standards/ui/admin-interface/rules/catalog-empty-recovery.md) | Обязательно | `ui/admin-interface` |
+| `interface.responsive-catalog-controls` | [Управление каталогом на узком экране](../registry/standards/ui/admin-interface/rules/responsive-catalog-controls.md) | Обязательно | `ui/admin-interface` |
+| `interface.calendar-availability` | [Агрегированная доступность календаря](../registry/standards/ui/admin-interface/rules/calendar-availability.md) | Обязательно | `ui/admin-interface` |
+| `interface.contextual-catalog-media` | [Релевантные изображения и промоблоки каталога](../registry/standards/ui/admin-interface/rules/contextual-catalog-media.md) | Рекомендуется | `ui/admin-interface` |
+| `interface.search-observation` | [Наблюдение за завершёнными поисковыми запросами](../registry/standards/ui/admin-interface/rules/search-observation.md) | Рекомендуется | `ui/admin-interface` |
 
 ## Фреймворки и CMS
 

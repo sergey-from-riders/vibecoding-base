@@ -7,10 +7,10 @@ level: "recommended"
 tags: ["интерфейс", "fuzzy-search"]
 technologies: ["Web"]
 published_at: "2026-11-13"
-reviewed_at: "2026-11-13"
+reviewed_at: "2026-11-29"
 order: 1303
 related: ["interface.search-suggestions", "interface.search-fallback", "interface.natural-search"]
-sources: ["https://docs.opensearch.org/latest/query-dsl/term/fuzzy/", "https://docs.opensearch.org/latest/query-dsl/compound/bool/"]
+sources: ["https://docs.opensearch.org/latest/query-dsl/term/fuzzy/", "https://docs.opensearch.org/latest/query-dsl/compound/bool/", "https://docs.opensearch.org/latest/analyzers/language-analyzers/index/", "https://docs.opensearch.org/latest/query-dsl/full-text/match-bool-prefix/"]
 ---
 
 # Поиск с учетом опечаток
@@ -49,6 +49,10 @@ Fuzzy matching расширяет текстовый поиск по расст�
 - Не размывайте tenant, авторизацию, диапазоны, даты, валюты и точные ID. Для bool с filter и should задайте minimum_should_match, если хотя бы одно текстовое условие обязательно.
 - Ограничьте время, объем и стоимость расширения. При отказе применяйте описанный fallback без удаления точных условий; не выполняйте действие по приблизительному результату автоматически.
 
+### Словоформы и короткие префиксы
+
+Для языка с падежами используйте подходящий анализатор и проверенные алиасы справочника. Не пытайтесь компенсировать каждую словоформу большим расстоянием редактирования: это увеличивает посторонние совпадения. Неполный последний токен обрабатывается отдельным prefix/autocomplete-путём; предлоги и общие слова не должны поглощать полезный префикс. Проверяйте коллизии сущностей и объяснимую обработку неопределённости. Конкретный анализатор выбирается по корпусу, а не по одному успешному запросу.
+
 ## Как проверить
 
 - Проверьте опечатку, перестановку букв, короткую строку, точный SKU, отсутствие совпадений и несколько близких названий.
@@ -66,3 +70,5 @@ Fuzzy matching расширяет текстовый поиск по расст�
 
 - [OpenSearch: Fuzzy query](https://docs.opensearch.org/latest/query-dsl/term/fuzzy/)
 - [OpenSearch: Boolean query](https://docs.opensearch.org/latest/query-dsl/compound/bool/)
+- [OpenSearch — анализаторы языка и исключения стемминга](https://docs.opensearch.org/latest/analyzers/language-analyzers/index/)
+- [OpenSearch — последний токен как префикс](https://docs.opensearch.org/latest/query-dsl/full-text/match-bool-prefix/)
