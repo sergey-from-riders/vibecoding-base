@@ -61,4 +61,4 @@
 - [Закрытие аудита и дальнейшие проверки](docs/standards-backlog.md), [промпт уточнения правила](prompts/refine-standard.md).
 - [Миграция и откат](docs/migration-to-docs-only.md), [безопасность](SECURITY.md), [лицензия MIT](LICENSE).
 
-[Разбор интерфейса каталога: 159 реплик и решений](docs/catalog-interface-lessons.md) · [Матрица приёмки и 50 запросов](templates/catalog-interface-acceptance.md).
+[Разбор интерфейса каталога: 169 записей и решений](docs/catalog-interface-lessons.md) · [Матрица приёмки и 50 запросов](templates/catalog-interface-acceptance.md).
