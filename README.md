@@ -20,6 +20,8 @@
 
 ## Начать работу
 
+Для проектирования поиска: [полная спецификация OpenSearch](docs/opensearch-search-specification.md) — 35 разделов от разбора строки до эксплуатации, [аудит кода и 41 проба](docs/opensearch-search-evidence.md), [91 связанный стандарт](docs/opensearch-standards-map.md), [794 поля административного поиска](docs/opensearch-field-registry.md) и [100 приёмочных сценариев](templates/opensearch-search-acceptance.md). Текущее поведение, требования и предлагаемые решения различены; документ не объявляет приложение исправленным.
+
 1. Выберите применимые ID в [каталоге](docs/catalog.md). Начальные соглашения языка и фреймворка описаны в [карте требований](docs/language-baselines.md).
 2. Используйте профиль [Go + Next.js + PostgreSQL](registry/stacks/go-next-postgres.md), [Python/FastAPI + React + PostgreSQL](registry/stacks/python-react-postgres.md), [публичного сайта РФ](registry/stacks/public-site-ru.md) или [сайта на 1С-Битрикс](registry/stacks/bitrix-site-ru.md).
 3. Прочитайте область применения, исключения, примеры и способ проверки каждой выбранной нормы. Уровень «Обязательно» не отменяет ее условия.
